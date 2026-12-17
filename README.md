@@ -68,7 +68,7 @@ Simple. Visible. Recoverable.
 ### Quick start
 
 ```bash
-git clone https://github.com/OWNER/agentic-command-factory.git
+git clone https://github.com/itzhiarayuro/agentic-command-factory.git
 cd agentic-command-factory
 
 mkdir -p "$HOME/.local/bin"
@@ -199,7 +199,7 @@ Simple. Visible. Recuperable.
 ### Inicio rápido
 
 ```bash
-git clone https://github.com/OWNER/agentic-command-factory.git
+git clone https://github.com/itzhiarayuro/agentic-command-factory.git
 cd agentic-command-factory
 
 mkdir -p "$HOME/.local/bin"
